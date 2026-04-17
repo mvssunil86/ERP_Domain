@@ -1,17 +1,17 @@
 # Statement of Work (SOW)
 ## Procurement Analytics – AI/ML & Data Engineering
 
-**Service Provider:** Emergere Technologies LLC  **Client:** Kiddie Global Solutions (KGS)  **Effective Start Date:** 20-Apr-2026  **Duration:** 6 Weeks
+**Service Provider:**   **Client:**   **Effective Start Date:**   **Duration:**  Weeks
 
 ---
 
 ## 1. Document Overview
-This Statement of Work (SOW) defines the scope, deliverables, timeline, team composition, and commercial terms for the Procurement Analytics engagement between Emergere Technologies LLC and Kiddie Global Solutions.
+This Statement of Work (SOW) defines the scope, deliverables, timeline, team composition, and commercial terms for the Procurement Analytics engagement between X and Y.
 
 ---
 
 ## 2. Problem Statement
-KGS operates across multiple ERP systems (JDE, Oracle, IFS) with fragmented procurement data and no unified spend visibility.
+Y operates across multiple ERP systems (JDE, Oracle, IFS) with fragmented procurement data and no unified spend visibility.
 
 **Key Challenges**
 - No consolidated spend visibility
@@ -64,10 +64,10 @@ Key components:
 ---
 
 ## 6. Team Composition
-- **Architect:** Siva
-- **Project Lead / BI:** Chilam
-- **AI Engineer:** Gowtham
-- **Data Engineer:** Sriram
+- **Architect:** 
+- **Project Lead / BI:** 
+- **AI Engineer:** 
+- **Data Engineer:** 
 
 ---
 
